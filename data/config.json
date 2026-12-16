@@ -1,15 +1,15 @@
 {
   "site": {
     "title": "Elbarae El-Ghannouchi - Backend Engineer",
-    "description": "Backend Engineer specializing in Java, Spring Boot, and scalable system design",
+    "description": "Backend engineer working with Java, Spring Boot, GraphQL and Kubernetes. Based in Morocco and open to international and remote roles.",
     "author": "Elbarae El-Ghannouchi"
   },
   "personal": {
     "firstName": "Elbarae",
     "lastName": "El-Ghannouchi",
     "title": "Backend Engineer",
-    "tagline": "Building scalable systems with Java and Spring Boot. Experienced in REST/GraphQL APIs, microservices architecture, and cloud deployments.",
-    "location": "Ben guerir, Morocco",
+    "tagline": "Building scalable backend systems with Java, Spring Boot and GraphQL, shipped on Docker and Kubernetes. Open to international backend roles, remote or in Europe.",
+    "location": "Benguerir, Morocco",
     "phone": "+212 708245933",
     "email": "barae.gh@gmail.com"
   },

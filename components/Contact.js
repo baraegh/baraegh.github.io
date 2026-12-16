@@ -21,7 +21,7 @@ const Contact = () => {
           Get In Touch
         </h2>
         <p style={{color: 'var(--text-secondary)', fontSize: '1.1rem', lineHeight: '1.8', marginBottom: '3rem'}} className="fade-in-up">
-          I'm currently looking for new opportunities in backend engineering and full-stack development. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+          I'm open to international backend engineering roles, remote or in Europe. Whether you have a role in mind, a question, or just want to say hi, I'll get back to you as soon as I can.
         </p>
         <div style={{display: 'flex', flexDirection: 'column', gap: '1.5rem', alignItems: 'center'}}>
           <a href={`mailto:${contact.contact.email}`} style={{padding: '1.2rem 2.5rem', background: 'transparent', border: '2px solid var(--accent-primary)', color: 'var(--accent-primary)', textDecoration: 'none', fontSize: '1.1rem', fontWeight: '500', transition: 'all 0.3s ease', fontFamily: "'JetBrains Mono', monospace", display: 'inline-block'}}

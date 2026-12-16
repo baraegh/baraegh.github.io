@@ -1,13 +1,38 @@
 {
   "paragraphs": [
-    "Backend Engineer with strong foundations in Java, data structures, and backend development. Currently working at Obens, building scalable ERP systems with Spring Boot, MongoDB, and Kubernetes.",
-    "My journey includes full-stack projects with React and TypeScript, with a focus on code quality, performance optimization, and system design. Student at 1337 Coding School (42 Network), building low-level systems and real-time applications.",
-    "Based in Ben guerir, Morocco, actively contributing to production systems and exploring opportunities in distributed systems and cloud architecture."
+    "Backend engineer with strong foundations in Java, Spring Boot and system design. I'm currently a Software Engineer Intern at Leyton in Casablanca, where I'm the sole backend engineer on an AI-powered product.",
+    "From January 2024 to March 2026 I was a Backend Engineer at Obens, leading the backend architecture of a production ERP traceability platform built with Spring Boot, GraphQL, MongoDB and Kubernetes.",
+    "I've been a student at 1337 Coding School (42 Network) since 2021, building low-level systems and real-time applications. I also work across Python/FastAPI, Node.js/TypeScript and React.",
+    "Based in Benguerir, Morocco, I'm open to international backend roles, remote or in Europe, and growing toward senior and architect-level engineering."
   ],
   "skills": {
-    "Backend": ["Java", "Spring Boot", "REST", "GraphQL", "MongoDB", "PostgreSQL"],
-    "DevOps": ["Docker", "Kubernetes", "CI/CD", "GitHub Actions"],
+    "Backend": ["Java", "Spring Boot", "REST", "GraphQL", "MongoDB", "PostgreSQL", "Python", "FastAPI", "Node.js"],
+    "DevOps": ["Docker", "Kubernetes", "Argo CD", "Kustomize", "CI/CD", "GitHub Actions"],
     "Frontend": ["React", "TypeScript", "JavaScript", "HTML/CSS"],
     "Other": ["C++", "FusionAuth", "Cerbos"]
-  }
+  },
+  "education": [
+    {
+      "school": "1337 Coding School (42 Network)",
+      "degree": "Student",
+      "period": "2021 - Present"
+    },
+    {
+      "school": "ENS Tetouan",
+      "degree": "Bachelor in Software & Web Development",
+      "period": "2020 - 2021"
+    },
+    {
+      "school": "ENSA Berrechid",
+      "degree": "DUT",
+      "period": "2018 - 2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "NVIDIA Certificate",
+      "issuer": "NVIDIA",
+      "url": "https://learn.nvidia.com/certificates?id=xVgpofdkQ86Md-p2gQZbGA"
+    }
+  ]
 }

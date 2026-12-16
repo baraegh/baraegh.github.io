@@ -50,8 +50,10 @@ const Projects = () => {
                 onMouseEnter={e => {e.currentTarget.style.borderColor = 'var(--accent-secondary)'; e.currentTarget.style.transform = 'translateY(-10px)';}}
                 onMouseLeave={e => {e.currentTarget.style.borderColor = 'var(--border)'; e.currentTarget.style.transform = 'translateY(0)';}}>
                 <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'start', marginBottom: '1rem'}}>
-                  <div style={{fontSize: '2rem', color: 'var(--accent-secondary)'}}>📁</div>
-                  <a href={project.github} target="_blank" rel="noopener noreferrer" style={{color: 'var(--text-secondary)', fontSize: '1.3rem', transition: 'color 0.3s ease'}} className="motion-link" onMouseEnter={e => e.target.style.color = 'var(--accent-primary)'} onMouseLeave={e => e.target.style.color = 'var(--text-secondary)'}>↗</a>
+                  <div style={{fontSize: '2rem', color: 'var(--accent-secondary)'}} aria-hidden="true">📁</div>
+                  {(project.github || project.link) && (
+                    <a href={project.github || project.link} target="_blank" rel="noopener noreferrer" aria-label={`${project.title} on ${project.github ? 'GitHub' : 'the web'} (opens in a new tab)`} style={{color: 'var(--text-secondary)', fontSize: '1.3rem', transition: 'color 0.3s ease'}} className="motion-link" onMouseEnter={e => e.target.style.color = 'var(--accent-primary)'} onMouseLeave={e => e.target.style.color = 'var(--text-secondary)'}>↗</a>
+                  )}
                 </div>
                 <h3 style={{fontSize: '1.5rem', fontWeight: '600', color: 'var(--text-primary)', marginBottom: '1rem'}}>{project.title}</h3>
                 <p style={{color: 'var(--text-secondary)', marginBottom: '1rem', lineHeight: '1.6'}}>{desc}</p>
@@ -63,7 +65,7 @@ const Projects = () => {
                   ))}
                 </ul>
                 {isLong && (
-                  <button onClick={() => setShowMoreArr(arr => arr.map((v, idx) => idx === i ? !v : v))} style={{alignSelf: 'flex-start', marginBottom: '1rem', background: 'none', border: 'none', color: 'var(--accent-primary)', cursor: 'pointer', fontFamily: "'JetBrains Mono', monospace", fontSize: '0.95rem', padding: 0}}>
+                  <button type="button" aria-expanded={!!showMoreArr[i]} onClick={() => setShowMoreArr(arr => arr.map((v, idx) => idx === i ? !v : v))} style={{alignSelf: 'flex-start', marginBottom: '1rem', background: 'none', border: 'none', color: 'var(--accent-primary)', cursor: 'pointer', fontFamily: "'JetBrains Mono', monospace", fontSize: '0.95rem', padding: 0}}>
                     {showMoreArr[i] ? 'Show less' : 'Show more'}
                   </button>
                 )}

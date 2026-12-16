@@ -69,7 +69,7 @@ const Header = () => {
           </div>
 
           {/* Main nav (desktop) */}
-          <nav className="header-desktop-nav" style={{
+          <nav className="header-desktop-nav" aria-label="Main" style={{
             display: 'flex',
             gap: '1.5rem',
             alignItems: 'center'
@@ -86,12 +86,13 @@ const Header = () => {
           {/* Mobile nav dropdown */}
           <div className={`header-mobile-backdrop ${menuOpen ? 'is-open' : ''}`} onClick={() => setMenuOpen(false)} aria-hidden="true" />
 
-          <div className={`header-mobile-nav ${menuOpen ? 'is-open' : ''}`} aria-hidden={!menuOpen}>
+          <div id="mobile-nav" className={`header-mobile-nav ${menuOpen ? 'is-open' : ''}`} aria-hidden={!menuOpen}>
             <div className="header-mobile-nav-top">
               <span style={{fontFamily: "'JetBrains Mono', monospace", color: 'var(--accent-primary)', fontSize: '0.85rem', letterSpacing: '0.2em'}}>MENU</span>
               <button
                 className="header-mobile-toggle header-mobile-toggle-close"
                 aria-label="Close menu"
+                tabIndex={menuOpen ? 0 : -1}
                 onClick={() => setMenuOpen(false)}
                 style={{display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: 40, height: 40, background: 'transparent', border: 'none', cursor: 'pointer'}}
               >
@@ -101,12 +102,13 @@ const Header = () => {
               </button>
             </div>
 
-            <nav className="header-mobile-links">
+            <nav className="header-mobile-links" aria-label="Mobile">
               {config.navItems.map((item, i) => (
                 <a
                   key={item + '-m'}
                   href={`#${item.toLowerCase()}`}
                   style={{animationDelay: `${i * 0.08}s`}}
+                  tabIndex={menuOpen ? 0 : -1}
                   onClick={() => setMenuOpen(false)}
                 >
                   <span className="header-mobile-link-index">0{i + 1}.</span>

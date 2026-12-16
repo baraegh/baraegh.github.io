@@ -34,15 +34,17 @@ const Experience = () => {
               <ul style={{listStyle: 'none', padding: 0, marginBottom: '1.5rem'}}>
                 {job.description.map((item, j) => (
                   <li key={j} style={{color: 'var(--text-secondary)', marginBottom: '0.8rem', paddingLeft: '1.5rem', position: 'relative', lineHeight: '1.6'}}>
-                    <span style={{position: 'absolute', left: 0, color: 'var(--accent-primary)'}}>▹</span>{item}
+                    <span aria-hidden="true" style={{position: 'absolute', left: 0, color: 'var(--accent-primary)'}}>▹</span>{item}
                   </li>
                 ))}
               </ul>
+              {job.tech && job.tech.length > 0 && (
               <div style={{display: 'flex', flexWrap: 'wrap', gap: '0.5rem'}}>
                 {job.tech.map(tech => (
                   <span key={tech} style={{padding: '0.3rem 0.8rem', background: 'var(--code-bg)', border: '1px solid var(--border)', fontSize: '0.75rem', color: 'var(--accent-primary)', fontFamily: "'JetBrains Mono', monospace"}}>{tech}</span>
                 ))}
               </div>
+              )}
             </div>
           ))}
         </div>
