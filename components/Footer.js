@@ -60,7 +60,7 @@ const Footer = () => {
             Built with React · Designed by {config.site.author}
           </div>
           <div style={{fontFamily: "'JetBrains Mono', monospace", fontSize: '0.8rem', color: 'var(--text-muted)'}}>
-            2026 · All rights reserved
+            {new Date().getFullYear()} · All rights reserved
           </div>
         </div>
       </div>

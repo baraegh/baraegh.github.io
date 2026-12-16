@@ -3,7 +3,7 @@
 [build]
   # No build command needed - static HTML
   publish = "."
-  
+
 [[redirects]]
   # Single Page Application routing
   from = "/*"
@@ -11,10 +11,21 @@
   status = 200
 
 [[headers]]
-  # Cache static assets
+  # Security headers, and revalidate HTML, JS and JSON so content updates show up right away
   for = "/*"
   [headers.values]
     X-Frame-Options = "DENY"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
-    Cache-Control = "public, max-age=31536000"
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  # Images can be cached for a week
+  for = "/*.png"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/*.svg"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

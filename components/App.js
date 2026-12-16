@@ -106,7 +106,7 @@ const App = () => {
   return (
     <>
       <Header />
-      <main>
+      <main id="main-content" tabIndex="-1" style={{outline: 'none'}}>
         <div className="hero-about-stack" ref={transitionRef}>
           <Hero />
           <About />
@@ -120,5 +120,5 @@ const App = () => {
   );
 };
 
-const root = document.getElementById('root');
-ReactDOM.render(<App />, root);
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<App />);

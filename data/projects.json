@@ -1,9 +1,51 @@
 {
   "projects": [
     {
+      "title": "Rihla (IN PROGRESS)",
+      "description": "Morocco-focused tourism super app MVP: a two-sided marketplace connecting travelers, through an AI concierge, with local agencies and guides through a B2B dashboard and API",
+      "tech": [
+        "Spring_Boot",
+        "GraphQL",
+        "PostgreSQL",
+        "MongoDB",
+        "React",
+        "AI_Agents"
+      ],
+      "highlights": [
+        "AI concierge for travelers as the core feature",
+        "B2B dashboard and API for agencies and guides",
+        "Data model built for the full vision, shipping tours and activities first",
+        "Pilot planned for Marrakech and Casablanca"
+      ]
+    },
+    {
+      "title": "barae.dev",
+      "description": "Freelance web design studio building landing pages for Moroccan small businesses such as restaurants, fitness coaches and real estate agents",
+      "tech": [
+        "React",
+        "Tailwind_CSS",
+        "Vercel"
+      ],
+      "highlights": [
+        "Responsive landing pages built with React and Tailwind CSS",
+        "Deployed on Vercel"
+      ]
+    },
+    {
       "title": "Cinema",
       "description": "Full-featured cinema administration platform built with Spring MVC, Hibernate/JPA, and FreeMarker, featuring real-time search, WebSocket-based chat rooms, and complete theater management",
-      "tech": ["Java", "Spring_MVC", "Hibernate", "JPA", "PostgreSQL", "FreeMarker", "WebSockets", "STOMP", "jQuery", "Apache_Tomcat"],
+      "tech": [
+        "Java",
+        "Spring_MVC",
+        "Hibernate",
+        "JPA",
+        "PostgreSQL",
+        "FreeMarker",
+        "WebSockets",
+        "STOMP",
+        "jQuery",
+        "Apache_Tomcat"
+      ],
       "github": "https://github.com/baraegh/Cinema",
       "highlights": [
         "Admin panel for managing halls, films, and sessions with Hibernate ORM",
@@ -16,7 +58,16 @@
     {
       "title": "Inception-of-Things (IN PROGRESS)",
       "description": "Kubernetes infrastructure automation with K3s/K3d, Vagrant, and GitOps using Argo CD for continuous deployment",
-      "tech": ["Kubernetes", "K3s", "K3d", "Vagrant", "Argo_CD", "Docker", "GitOps", "Ingress"],
+      "tech": [
+        "Kubernetes",
+        "K3s",
+        "K3d",
+        "Vagrant",
+        "Argo_CD",
+        "Docker",
+        "GitOps",
+        "Ingress"
+      ],
       "github": "https://github.com/baraegh/Inception_of_things",
       "highlights": [
         "Multi-VM K3s cluster with controller and worker nodes via Vagrant",
@@ -29,7 +80,12 @@
     {
       "title": "Ft_transcendence",
       "description": "Real-time multiplayer Ping-Pong platform with websockets, chat system, user authentication, and match ranking logic",
-      "tech": ["NestJS", "React", "TypeScript", "PostgreSQL"],
+      "tech": [
+        "NestJS",
+        "React",
+        "TypeScript",
+        "PostgreSQL"
+      ],
       "github": "https://github.com/baraegh/ft_transcendence",
       "highlights": [
         "Real-time websockets for multiplayer games",
@@ -40,7 +96,15 @@
     {
       "title": "Inception",
       "description": "Multi-container Docker infrastructure with NGINX, WordPress, and MariaDB, orchestrated via Docker Compose with TLS, volumes, and custom networks",
-      "tech": ["Docker", "Docker_Compose", "NGINX", "WordPress", "MariaDB", "TLS/SSL", "Alpine_Linux"],
+      "tech": [
+        "Docker",
+        "Docker_Compose",
+        "NGINX",
+        "WordPress",
+        "MariaDB",
+        "TLS/SSL",
+        "Alpine_Linux"
+      ],
       "github": "https://github.com/baraegh/Inception",
       "highlights": [
         "Custom Dockerfiles for each service without pre-built images",
@@ -53,7 +117,11 @@
     {
       "title": "Webserv",
       "description": "C++ HTTP Server implemented from scratch with non-blocking I/O, CGI support, and multi-port capability",
-      "tech": ["C++", "HTTP", "CGI"],
+      "tech": [
+        "C++",
+        "HTTP",
+        "CGI"
+      ],
       "github": "https://github.com/rimney/WebServ",
       "highlights": [
         "Non-blocking I/O and cookie handling",
@@ -64,8 +132,12 @@
     {
       "title": "Ft_containers",
       "description": "Recreation of C++ STL containers (vector, stack, map) according to C++98 standard",
-      "tech": ["C++", "STL", "Data_Structures"],
-      "github": "https://github.com/baraegh/cursus42",
+      "tech": [
+        "C++",
+        "STL",
+        "Data_Structures"
+      ],
+      "github": "https://github.com/baraegh/ft_containers",
       "highlights": [
         "Memory management optimization",
         "Deep understanding of data structures",

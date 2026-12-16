@@ -114,15 +114,19 @@ Edit CSS variables in the `<style>` section:
 ```
 
 ### Content
-Update content directly in the React components:
-- **Hero section**: Line ~180
-- **About section**: Line ~300
-- **Experience section**: Line ~430
-- **Projects section**: Line ~600
-- **Contact section**: Line ~780
+All text lives in JSON files under `data/`, so most updates need no code changes:
+- `data/config.json`: name, title, tagline, location, contact details, nav items, social links
+- `data/about.json`: About paragraphs, tech stack, education and certifications
+- `data/experience.json`: jobs (newest first)
+- `data/projects.json`: projects (a card shows a link only when `github` or `link` is set)
+- `data/contact.json`: contact section details
+
+Also update by hand when your roles change:
+- the `<noscript>` summary and the JSON-LD block in `index.html` (what search engines and visitors without JavaScript see)
+- the `?v=` number on the component `<script>` tags in `index.html`, so browsers fetch the new code
 
 ### Fonts
-Change fonts in the Google Fonts import (line 9) and CSS font-family declarations.
+Change fonts in the Google Fonts import in `index.html` and the CSS font-family declarations.
 
 ## Performance
 
@@ -130,7 +134,7 @@ Change fonts in the Google Fonts import (line 9) and CSS font-family declaration
 - Minimal dependencies (React only)
 - Optimized animations with CSS
 - Grain texture via inline SVG
-- No external image assets
+- Social preview image: `og-image.png` (1200 x 630)
 
 ## Browser Support
 
@@ -148,7 +152,7 @@ MIT License - Feel free to use this as a template for your own portfolio!
 - Email: barae.gh@gmail.com
 - GitHub: [@baraegh](https://github.com/baraegh)
 - LinkedIn: [baraegh](https://linkedin.com/in/baraegh)
-- Location: Casablanca, Morocco
+- Location: Benguerir, Morocco
 
 ---
 

@@ -4,17 +4,47 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Elbarae El-Ghannouchi - Backend Engineer</title>
-    <meta name="description" content="Backend Engineer specializing in Java, Spring Boot, and scalable system design">
+    <meta name="description" content="Backend engineer working with Java, Spring Boot, GraphQL and Kubernetes. Based in Morocco and open to international and remote roles.">
     <link rel="canonical" href="https://baraegh.github.io/" />
     <meta property="og:title" content="Elbarae El-Ghannouchi - Backend Engineer" />
-    <meta property="og:description" content="Backend Engineer specializing in Java, Spring Boot, and scalable system design" />
+    <meta property="og:description" content="Backend engineer working with Java, Spring Boot, GraphQL and Kubernetes. Based in Morocco and open to international and remote roles." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://baraegh.github.io/" />
-    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:image" content="https://baraegh.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Elbarae El-Ghannouchi, Backend Engineer" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://baraegh.github.io/og-image.png" />
     <meta name="twitter:title" content="Elbarae El-Ghannouchi - Backend Engineer" />
-    <meta name="twitter:description" content="Backend Engineer specializing in Java, Spring Boot, and scalable system design" />
+    <meta name="twitter:description" content="Backend engineer working with Java, Spring Boot, GraphQL and Kubernetes. Based in Morocco and open to international and remote roles." />
     <meta name="theme-color" content="#0a0a0a" />
+    <meta name="author" content="Elbarae El-Ghannouchi" />
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Elbarae El-Ghannouchi",
+        "jobTitle": "Backend Engineer",
+        "worksFor": { "@type": "Organization", "name": "Obens" },
+        "url": "https://baraegh.github.io/",
+        "image": "https://baraegh.github.io/me.png",
+        "address": { "@type": "PostalAddress", "addressLocality": "Benguerir", "addressCountry": "MA" },
+        "alumniOf": [
+            { "@type": "EducationalOrganization", "name": "ENS Tetouan" },
+            { "@type": "EducationalOrganization", "name": "ENSA Berrechid" }
+        ],
+        "hasCredential": {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Building Agentic AI Applications with Large Language Models",
+            "credentialCategory": "Certificate of Competency",
+            "recognizedBy": { "@type": "Organization", "name": "NVIDIA" },
+            "url": "https://learn.nvidia.com/certificates?id=xVgpofdkQ86Md-p2gQZbGA"
+        },
+        "knowsAbout": ["Java", "Spring Boot", "GraphQL", "MongoDB", "Kubernetes", "Docker", "Argo CD", "Python", "FastAPI", "React"],
+        "sameAs": ["https://github.com/baraegh", "https://linkedin.com/in/baraegh"]
+    }
+    </script>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -860,17 +890,6 @@
             }
         }
 
-        /* Final override: restore green radial for iPads */
-        @media (min-width: 768px) and (max-width: 1024px) {
-            .hero-backdrop {
-                background:
-                    radial-gradient(circle at 50% 44%, rgba(0, 255, 136, 0.30) 0%, rgba(0, 255, 136, 0.16) 16%, transparent 38%) !important,
-                    radial-gradient(circle at 50% 52%, rgba(0, 136, 255, 0.08) 0%, transparent 42%) !important,
-                    linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 26%) !important,
-                    linear-gradient(180deg, #101010 0%, #0a0a0a 100%) !important;
-            }
-        }
-
         /* iPad: make hero portrait large like desktop */
         @media (min-width: 768px) and (max-width: 1024px) {
             .hero-center-layer .hero-image-frame {
@@ -883,6 +902,62 @@
             }
         }
 
+        .skip-link {
+            position: absolute;
+            left: 1rem;
+            top: -100px;
+            padding: 0.6rem 1rem;
+            background: var(--accent-primary);
+            color: var(--bg-primary);
+            font-family: 'JetBrains Mono', monospace;
+            font-weight: 600;
+            text-decoration: none;
+            z-index: 10000;
+        }
+
+        .skip-link:focus {
+            top: 1rem;
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        a:focus-visible,
+        button:focus-visible {
+            outline: 2px solid var(--accent-primary);
+            outline-offset: 3px;
+        }
+
+        .text-link {
+            color: var(--accent-primary);
+            text-decoration: none;
+        }
+
+        .text-link:hover {
+            text-decoration: underline;
+        }
+
+        .noscript-fallback {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 6rem 1.5rem;
+            color: var(--text-secondary);
+        }
+
+        .noscript-fallback h1 { color: var(--accent-primary); margin-bottom: 0.5rem; }
+        .noscript-fallback h2 { color: var(--text-primary); margin: 2rem 0 0.75rem; font-size: 1.3rem; }
+        .noscript-fallback a { color: var(--accent-primary); }
+        .noscript-fallback ul { padding-left: 1.25rem; }
+
         ::-webkit-scrollbar { width: 8px; }
         ::-webkit-scrollbar-track { background: var(--bg-primary); }
         ::-webkit-scrollbar-thumb {
@@ -893,25 +968,43 @@
     </style>
 </head>
 <body>
-    <a href="#main-content" class="skip-link" style="position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden;background:#222;color:#fff;z-index:10000;">Skip to main content</a>
-    <div class="grain" aria-hidden="true" title="Background grain texture"></div>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div class="grain" aria-hidden="true"></div>
 
-    <main id="main-content" role="main" aria-label="Main content">
-        <div id="root"></div>
-    </main>
+    <div id="root"></div>
+
+    <noscript>
+        <div class="noscript-fallback">
+            <h1>Elbarae El-Ghannouchi</h1>
+            <p>Backend Engineer based in Benguerir, Morocco. Java, Spring Boot, GraphQL, MongoDB, Docker and Kubernetes. Open to international backend roles, remote or in Europe.</p>
+            <h2>Experience</h2>
+            <ul>
+                <li>Backend Engineer, Obens (Jan 2024 - Present)</li>
+                <li>Web Developer Intern, AdSello (Mar 2021 - Jul 2021)</li>
+                <li>Web Developer Intern, Delta Solutions (May 2020 - Jun 2020)</li>
+            </ul>
+            <h2>Certifications</h2>
+            <ul>
+                <li><a href="https://learn.nvidia.com/certificates?id=xVgpofdkQ86Md-p2gQZbGA">Building Agentic AI Applications with Large Language Models</a>, NVIDIA (Oct 2026)</li>
+            </ul>
+            <h2>Contact</h2>
+            <p><a href="mailto:barae.gh@gmail.com">barae.gh@gmail.com</a> · <a href="https://github.com/baraegh">GitHub</a> · <a href="https://linkedin.com/in/baraegh">LinkedIn</a></p>
+            <p>Turn on JavaScript to see the full site.</p>
+        </div>
+    </noscript>
 
     <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
     <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
     <script src="https://unpkg.com/@babel/standalone@7.24.7/babel.min.js"></script>
     
-    <script type="text/babel" data-presets="react" src="./components/Header.js?v=2"></script>
-    <script type="text/babel" data-presets="react" src="./components/Hero.js?v=4"></script>
-    <script type="text/babel" data-presets="react" src="./components/About.js"></script>
-    <script type="text/babel" data-presets="react" src="./components/Experience.js"></script>
-    <script type="text/babel" data-presets="react" src="./components/Projects.js"></script>
-    <script type="text/babel" data-presets="react" src="./components/Contact.js"></script>
-    <script type="text/babel" data-presets="react" src="./components/Footer.js"></script>
-    <script type="text/babel" data-presets="react" src="./components/App.js"></script>
+    <script type="text/babel" data-presets="react" src="./components/Header.js?v=8"></script>
+    <script type="text/babel" data-presets="react" src="./components/Hero.js?v=8"></script>
+    <script type="text/babel" data-presets="react" src="./components/About.js?v=8"></script>
+    <script type="text/babel" data-presets="react" src="./components/Experience.js?v=8"></script>
+    <script type="text/babel" data-presets="react" src="./components/Projects.js?v=8"></script>
+    <script type="text/babel" data-presets="react" src="./components/Contact.js?v=8"></script>
+    <script type="text/babel" data-presets="react" src="./components/Footer.js?v=8"></script>
+    <script type="text/babel" data-presets="react" src="./components/App.js?v=8"></script>
 
     <script>
         (function () {
