@@ -16,6 +16,16 @@
       "FastAPI",
       "Node.js"
     ],
+    "AI & Agents": [
+      "Agentic workflows",
+      "Tool calling",
+      "Structured output",
+      "Claude API",
+      "OpenAI API",
+      "LiteLLM",
+      "RAG",
+      "Multi-agent systems"
+    ],
     "DevOps": [
       "Docker",
       "Kubernetes",
