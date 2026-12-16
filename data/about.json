@@ -6,10 +6,36 @@
     "Based in Benguerir, Morocco, I'm open to international backend roles, remote or in Europe, and growing toward senior and architect-level engineering."
   ],
   "skills": {
-    "Backend": ["Java", "Spring Boot", "REST", "GraphQL", "MongoDB", "PostgreSQL", "Python", "FastAPI", "Node.js"],
-    "DevOps": ["Docker", "Kubernetes", "Argo CD", "Kustomize", "CI/CD", "GitHub Actions"],
-    "Frontend": ["React", "TypeScript", "JavaScript", "HTML/CSS"],
-    "Other": ["C++", "FusionAuth", "Cerbos"]
+    "Backend": [
+      "Java",
+      "Spring Boot",
+      "REST",
+      "GraphQL",
+      "MongoDB",
+      "PostgreSQL",
+      "Python",
+      "FastAPI",
+      "Node.js"
+    ],
+    "DevOps": [
+      "Docker",
+      "Kubernetes",
+      "Argo CD",
+      "Kustomize",
+      "CI/CD",
+      "GitHub Actions"
+    ],
+    "Frontend": [
+      "React",
+      "TypeScript",
+      "JavaScript",
+      "HTML/CSS"
+    ],
+    "Other": [
+      "C++",
+      "FusionAuth",
+      "Cerbos"
+    ]
   },
   "education": [
     {
@@ -30,8 +56,8 @@
   ],
   "certifications": [
     {
-      "name": "NVIDIA Certificate",
-      "issuer": "NVIDIA",
+      "name": "Building Agentic AI Applications with Large Language Models",
+      "issuer": "NVIDIA · Certificate of Competency · Oct 2026",
       "url": "https://learn.nvidia.com/certificates?id=xVgpofdkQ86Md-p2gQZbGA"
     }
   ]
